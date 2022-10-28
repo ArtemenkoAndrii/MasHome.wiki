@@ -13,7 +13,7 @@ To enter spending you will need just a few taps. Moreover, the application can g
 
 **Message rule** - User-created rule by which spending messages(push and SMS) are selected
 
-## Budget
+## Budget basics
 The **week-based budgets** start every same day of the week, for instance, every Monday. The exact day can be configured in the budget settings.
 
 The **month-based budgets** start every same day of the month. For instance 5 of September, then the 5 of October, etc. It also can be configured.
