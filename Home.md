@@ -29,8 +29,11 @@ In today's world, most purchases are paid for with credit and debit cards. If yo
 To create a message rule go to the "Messages" tab, tap on the three dots menu and choose "Rules". On the tab that opens, click the plus button.
 
 **Sender** - message sender name(usually this is a bank name)
+
 **Expenditure matcher** - any word or phrase from the message body which identifies the expenditure.
+
 **Amount matcher** - a template for recognizing the transaction amount.
+
 **Expenditure** - an expenditure name to bind spending.
 
 Example:
