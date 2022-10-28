@@ -15,7 +15,9 @@ To enter spending you will need just a few taps. Moreover, the application can g
 
 ## Budget
 The week-based budgets start every same day of the week, for instance, every Monday. The exact day can be configured in the budget settings.
+
 The month-based budgets start every same day of the month. For instance 5 of September, then the 5 of October, etc. It also can be configured.
+
 Quartal and year-based budgets always have a fixed start date - the beginning of the quartal and the beginning of the year respectivelyю
 ![image](https://user-images.githubusercontent.com/19709306/198694340-a515d64d-526f-484f-9fe2-41637ed213d3.png)
 
