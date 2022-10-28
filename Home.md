@@ -8,3 +8,5 @@ To enter spending you will need just a few taps. Moreover, the application can g
 **Expenditure** - is a set of spendings grouped together. For instance, coffee spending might be bound to "Food" expenditure.
 
 **Budget** - a set of expenditures planned for a time period. The Mas Money supports such budget periods as a week, two weeks, month, quarter, and year.
+
+**Message** - a push notification or SMS captured in accordance with the message rules.
