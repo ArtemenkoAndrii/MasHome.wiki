@@ -23,5 +23,19 @@ The **month-based budgets** start every same day of the month. For instance 5 of
 Most budgets have similar expenditure items and repeat over time. That is why we've created the **budget template** - it contains typical expenditures and each new budget is created based on them.
 ![image](https://user-images.githubusercontent.com/19709306/198694340-a515d64d-526f-484f-9fe2-41637ed213d3.png)
 
+## Capturing messages
+In today's world, most purchases are paid for with credit and debit cards. If your bank informs you about such operations via SMS or push notifications, you can set up automatic spending accounting.
+
+To create a message rule go to the "Messages" tab, tap on the three dots menu and choose "Rules". On the tab that opens, click the plus button.
+
+**Sender** - message sender name(usually this is a bank name)
+**Expenditure matcher** - any word or phrase from the message body which identifies the expenditure.
+**Amount matcher** - a template for recognizing the transaction amount.
+**Expenditure** - an expenditure name to bind spending.
+
+Example:
+![image](https://user-images.githubusercontent.com/19709306/198700639-7c3bb3b7-a7ce-44f4-ae91-1460b297ec71.png)
+
+
 
 
