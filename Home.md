@@ -14,6 +14,7 @@ To enter spending you will need just a few taps. Moreover, the application can g
 **Message rule** - User-created rule by which spending messages(push and SMS) are selected
 
 ## Budget
-![image](https://user-images.githubusercontent.com/19709306/198693918-79582179-47e2-471a-a3f2-878baabd24fb.png)
+![image](https://user-images.githubusercontent.com/19709306/198694340-a515d64d-526f-484f-9fe2-41637ed213d3.png)
+
 
 
