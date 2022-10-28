@@ -19,6 +19,8 @@ The **week-based budgets** start every same day of the week, for instance, every
 The **month-based budgets** start every same day of the month. For instance 5 of September, then the 5 of October, etc. It also can be configured.
 
 **Quartal** and **year-based** budgets always have a fixed start date - the beginning of the quartal and the beginning of the year respectivelyю
+
+Most budgets have similar expenditure items and repeat over time. That is why we've created the **budget template** - it contains typical expenditures and each new budget is created based on them.
 ![image](https://user-images.githubusercontent.com/19709306/198694340-a515d64d-526f-484f-9fe2-41637ed213d3.png)
 
 
