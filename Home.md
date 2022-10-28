@@ -10,3 +10,5 @@ To enter spending you will need just a few taps. Moreover, the application can g
 **Budget** - a set of expenditures planned for a time period. The Mas Money supports such budget periods as a week, two weeks, month, quarter, and year.
 
 **Message** - a push notification or SMS captured in accordance with the message rules.
+
+**Message rule** - User-created rule by which spending messages(push and SMS) are selected
