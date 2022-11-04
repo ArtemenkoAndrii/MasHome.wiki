@@ -7,7 +7,7 @@ If you choose to use my application, then you agree to the collection and use of
 The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which are accessible at Mas Home unless otherwise defined in this Privacy Policy.
 
 ## Information Collection and Use
-Mas Money may capture and collect SMS messages and Push Notifications according to the rules set by the end user(including disabling such features).
+Mas Money may capture and collect SMS messages and Push Notifications according to the rules set by the end user(including the ability to disable such features).
 The collected data never leaves the device, the author and 3rd parties don't have any access to it and do not distribute it in any way.
 
 ## Application permissions
