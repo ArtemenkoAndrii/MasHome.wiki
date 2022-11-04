@@ -1,3 +1,7 @@
+This privacy notice for Andrii Artemenko("we", "us", "our"), describes how and why we might collect, store, use, and process your information when you use our services("Services"), such as when you:
+* Download and use our mobile application(Mas Money) or any other application of ours that links to this privacy notice.
+* Engage with us in other related ways, including any sales, marketing, or events. 
+
 Andrii Artemenko built the "Mas Money" app as a free app. This application is provided by Andrii Artemenko at no cost and is intended for use as is.
 
 This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my application.
