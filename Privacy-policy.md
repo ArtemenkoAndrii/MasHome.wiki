@@ -2,13 +2,7 @@ This privacy notice for Andrii Artemenko("we", "us", "our"), describes how and w
 * Download and use our mobile application(Mas Money) or any other application of ours that links to this privacy notice.
 * Engage with us in other related ways, including any sales, marketing, or events. 
 
-Andrii Artemenko built the "Mas Money" app as a free app. This application is provided by Andrii Artemenko at no cost and is intended for use as is.
-
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my application.
-
-If you choose to use my application, then you agree to the collection and use of information in relation to this policy. The Personal Information that Mas Money collects is used for providing and improving the application. I will not use or share your information with anyone except as described in this Privacy Policy.
-
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which are accessible at Mas Home unless otherwise defined in this Privacy Policy.
+We built the "Mas Money" app as a free app. This application is provided by us at no cost and is intended for use as is. If you choose to use this application, then you agree to the collection and use of information in relation to this policy. 
 
 ## Information Collection and Use
 Mas Money may capture and collect SMS messages and Push Notifications according to the rules set by the end user(including the ability to disable such features).
