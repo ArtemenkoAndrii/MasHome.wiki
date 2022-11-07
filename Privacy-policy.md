@@ -5,11 +5,14 @@ This privacy notice for Andrii Artemenko("we", "us", "our"), describes how and w
 We built the "Mas Money" app as a free app. This application is provided by us at no cost and is intended for use as is. If you choose to use this application, then you agree to the collection and use of information in relation to this policy. 
 
 ## Information Collection and Use
-Mas Money may capture and collect personal and sensitive information such as SMS messages and Push Notifications according to the rules set by the end user(including the ability to disable such features).
-The collected data never leaves the device, the author and 3rd parties don't have any access to it and do not distribute it in any way.
+The Mas Money app collects and stores all user-entered data on the user's device only and does not transfer it to any other servers or devices as well as doesn't share it with any 3rd parties.
+For more efficient use of the application, the user may allow the application to capture SMS messages and Push Notifications which will be collected and processed the same way as user-entered data(not shared and not distributed with anyone).
 
 ## Application permissions
-To make the application easier to use Mas Money requires SMS and Push Notifications access. To be able to capture the Push Notification sender name the application requires the ability to read information about other applications which may be considered data senders.
+In order to use the application as efficiently as possible, the user may grant the following permissions:
+android.permission.RECEIVE_SMS to allow the application to capture SMS messages.
+android.permission.QUERY_ALL_PACKAGES to allow Mas Money to read the name of a Push Notification sender.
+To activate the ability to capture Push Notifications it is also necessary to allow "Device & app notifications" permission in the "Special app access" section. 
 
 ## Information Safety
 We have organizational and technical processes and procedures in place to protect your personal information. However, no electronic transmission over the internet or information storage technology can be guaranteed to be 100% secure, so we cannot promise or guarantee that hackers, cybercriminals, or other unauthorized third parties will not be able to defeat our security and improperly collect, access, steal, or modify your information. 
