@@ -10,8 +10,8 @@ For more efficient use of the application, the user may allow the application to
 
 ## Application permissions
 In order to use the application as efficiently as possible, the user may grant the following permissions:
-android.permission.RECEIVE_SMS to allow the application to capture SMS messages.
-android.permission.QUERY_ALL_PACKAGES to allow Mas Money to read the name of a Push Notification sender.
+**android.permission.RECEIVE_SMS** to allow the application to capture SMS messages.
+**android.permission.QUERY_ALL_PACKAGES** to allow Mas Money to read the name of a Push Notification sender.
 To activate the ability to capture Push Notifications it is also necessary to allow "Device & app notifications" permission in the "Special app access" section. 
 
 ## Information Safety
