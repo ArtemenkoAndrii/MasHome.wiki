@@ -47,6 +47,13 @@ In this example, the sender is **Revolut** and the expenditure matcher is **Fcia
 The amount is **€8** but pay attention, it isn't the only amount in this message. So to make the amount matcher more unique we use an additional word from the message: **Paid €{amount}**. It says we are interested in any amount which starts after "Paid €" phrase.
 ![image](https://user-images.githubusercontent.com/19709306/201645043-92712125-d0e2-4f90-93b6-5cca78da7c31.png)
 
+## FAQ
+**1. What currencies does Mas Money support?**
+Mas Money does not have an explicit reference to currencies, but only works with numbers. Therefore, you can use any currency that uses decimals (most modern world currencies).
+
+**2. Why does my antivirus consider the application dangerous?**
+The application has the ability to capture SMS and Push Notifications, which can potentially be regarded as a threat. Happy to inform you that Mas Money keeps all the data on the local device only and NEVER shares it with whoever. Moreover, the application captures messages strictly in accordance with user rules including the ability totally turn this feature off.
+
 
 
 
