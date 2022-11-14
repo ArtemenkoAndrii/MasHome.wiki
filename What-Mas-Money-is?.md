@@ -35,8 +35,11 @@ To create a message rule go to the "Messages" tab, tap on the three dots menu an
 
 **Expenditure** - an expenditure name to bind spending.
 
-Example:
-![image](https://user-images.githubusercontent.com/19709306/198700639-7c3bb3b7-a7ce-44f4-ae91-1460b297ec71.png)
+Example 1:
+In this example, the sender is **BBVA Spain** and the expenditure matcher is **STARTBUCKS** (Let's bind coffee to the "Food").
+The amount is **11,90 EUR** but because the exact value each time can be different we use **{amount}** as a placeholder.
+![image](https://user-images.githubusercontent.com/19709306/201643299-930acb64-0ce2-4a7b-a6ce-91f02a1008c5.png)
+
 
 
 
