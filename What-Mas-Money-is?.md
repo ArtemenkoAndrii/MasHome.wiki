@@ -49,7 +49,7 @@ The amount is **€8** but pay attention, it isn't the only amount in this messa
 
 ## FAQ
 **1. What currencies does Mas Money support?**
-`Mas Money does not have an explicit reference to currencies, but only works with numbers. Therefore, you can use any currency that uses decimals (most modern world currencies).`
+> Mas Money does not have an explicit reference to currencies, but only works with numbers. Therefore, you can use any currency that uses decimals (most modern world currencies).
 
 **2. Why does my antivirus consider the application dangerous?**
 
