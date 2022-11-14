@@ -37,9 +37,15 @@ To create a message rule go to the "Messages" tab, tap on the three dots menu an
 
 ### Example 1:
 In this example, the sender is **BBVA Spain** and the expenditure matcher is **STARTBUCKS** (Let's bind coffee to the "Food").
-The amount is **11,90 EUR** but because the exact value each time can be different we use **{amount}** as a placeholder to specify that the any about can be here.
+
+The amount is **11,90 EUR** but because the exact value each time can be different we use **{amount}** as a placeholder to specify that any amount can be here.
 ![image](https://user-images.githubusercontent.com/19709306/201643299-930acb64-0ce2-4a7b-a6ce-91f02a1008c5.png)
 
+### Example 2:
+In this example, the sender is **Revolut** and the expenditure matcher is **Fcia** (Apparently an abbreviation for the word pharmacy).
+
+The amount is **€8** but pay attention, it isn't the only amount in this message. So to make the amount matcher more unique we use an additional word from the message: **Paid €{amount}**. It says we are interested in any amount which starts after "Paid €" phrase.
+![image](https://user-images.githubusercontent.com/19709306/201645043-92712125-d0e2-4f90-93b6-5cca78da7c31.png)
 
 
 
