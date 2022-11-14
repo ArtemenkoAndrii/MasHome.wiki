@@ -45,7 +45,7 @@ The amount is **11,90 EUR** but because the exact value each time can be differe
 In this example, the sender is **Revolut** and the expenditure matcher is **Fcia** (Apparently an abbreviation for the word pharmacy).
 
 The amount is **€8** but pay attention, it isn't the only amount in this message. So to make the amount matcher more unique we use an additional word from the message: **Paid €{amount}**. It says we are interested in any amount which starts after "Paid €" phrase.
-![image](https://user-images.githubusercontent.com/19709306/201645043-92712125-d0e2-4f90-93b6-5cca78da7c31.png)
+![image](https://user-images.githubusercontent.com/19709306/201660547-856b1340-406e-45e2-9c44-c35939563a57.png)
 
 ## FAQ
 **1. What currencies does Mas Money support?**
