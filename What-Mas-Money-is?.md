@@ -2,7 +2,7 @@ Mas Money - is a spending tracker focused on simplicity and convenience in daily
 To enter spending you will need just a few taps. Moreover, the application can grab the data right from your bank notifications or SMS saving you from having to do it manually.
 
 ## Key Terms
-**Spending** - is a one-time purchase. For instance, you've bought a coffee for 5 euros.
+**Spending** - is a one-time purchase. For instance, you've bought a coffee for 2 euros.
 
 **Expenditure** - is a set of spendings grouped together. For instance, coffee spending might be bound to "Food" expenditure.
 
