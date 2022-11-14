@@ -48,11 +48,14 @@ The amount is **€8** but pay attention, it isn't the only amount in this messa
 ![image](https://user-images.githubusercontent.com/19709306/201645043-92712125-d0e2-4f90-93b6-5cca78da7c31.png)
 
 ## FAQ
-**1. What currencies does Mas Money support?**
+1. What currencies does Mas Money support?
 Mas Money does not have an explicit reference to currencies, but only works with numbers. Therefore, you can use any currency that uses decimals (most modern world currencies).
 
-**2. Why does my antivirus consider the application dangerous?**
+2. Why does my antivirus consider the application dangerous?
 The application has the ability to capture SMS and Push Notifications, which can potentially be regarded as a threat. Happy to inform you that Mas Money keeps all the data on the local device only and NEVER shares it with whoever. Moreover, the application captures messages strictly in accordance with user rules including the ability totally turn this feature off.
 
-**3. Why doesn't message capture work on my device?**
+3. Why doesn't message capture work on my device?
 Some devices(for instance Xiaomi and Huawei) have their own highly customized Android skins which may require additional tweaks from the user side. Please ensure that the application is allowed to work in the background mode, it is added to the battery-saver exceptions list and allowed for the autostart.
+
+4. I would like to propose an extra feature for this app, what should I do?
+Please contact us at mas.home.app@gmail.com and we will answer you as soon as possible.
