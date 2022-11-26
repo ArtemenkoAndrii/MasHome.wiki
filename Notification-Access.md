@@ -7,7 +7,7 @@ To allow Mas Money to capture the push notifications the user needs to do the fo
 Different devices may have different settings, but the most common examples are listed below.
 
 Google Pixel devices:
-![image](https://user-images.githubusercontent.com/19709306/204110121-d6c79bcb-8e1b-4ea5-99d1-093eb16312d9.png)
+![image](https://user-images.githubusercontent.com/19709306/204110139-6089aadc-af28-4df2-abaf-b86be23f891e.png)
 
 Huawei devices:
 ![image](https://user-images.githubusercontent.com/19709306/204109004-8b05e445-6e59-47ba-9862-14671726fe20.png)
