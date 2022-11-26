@@ -13,5 +13,5 @@ Different devices may have different settings, but the most common examples are 
 ![image](https://user-images.githubusercontent.com/19709306/204110210-b6910eaa-2239-4de4-875c-9d4cccb1cd13.png)
 
 **Xiaomi devices:**
-![image](https://user-images.githubusercontent.com/19709306/204109028-ec6f573d-47ec-4cfc-a58e-cdfe5903ba60.png)
+![image](https://user-images.githubusercontent.com/19709306/204110327-4ac5cfe4-1f43-4b05-b4a7-f8886e473c0d.png)
 
