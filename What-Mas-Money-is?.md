@@ -35,6 +35,8 @@ To create a message rule go to the "Messages" tab, tap on the three dots menu an
 
 **Expenditure** - an expenditure name to bind spending.
 
+To enable this option please ensure [notification access is allowed](https://github.com/ArtemenkoAndrii/MasHome/wiki/Notification-Access)  for the Mas Money app.
+
 ### Example 1:
 In this example, the sender is **BBVA Spain** and the expenditure matcher is **STARTBUCKS** (Let's bind coffee to the "Food").
 
