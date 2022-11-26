@@ -7,7 +7,10 @@ To allow Mas Money to capture the push notifications the user needs to do the fo
 Different devices may have different settings, but the most common examples are listed below.
 
 **Google Pixel devices:**
-Open setting menu 
+
+Open "Setting" menu and type "Device and app notifications" in the search box.
+
+Tap on "Mas Money" application icon and switch on "Allow notification access" toggle.
 ![image](https://user-images.githubusercontent.com/19709306/204110139-6089aadc-af28-4df2-abaf-b86be23f891e.png)
 
 **Huawei devices:**
