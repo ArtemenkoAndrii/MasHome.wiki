@@ -24,21 +24,22 @@ The app does not require registration and is extremely easy to use. By default, 
 
 ![image](https://github.com/ArtemenkoAndrii/MasHome/assets/19709306/2f8683cd-0167-44cb-9639-a0d629cb399a)
 
-For greater transparency, automatic message capture is turned off by default. You can enable it in the app settings. For more detailed information, follow this link.
+For greater transparency, automatic message capture is turned off by default. You can enable it in the app settings. For more detailed information, follow [this link](https://github.com/ArtemenkoAndrii/MasHome/wiki/Notification-Access).
 
 ## FAQ
 **1. What currencies does Mas Money support?**
 
-Mas Money does not have an explicit reference to currencies, but only works with numbers. Therefore, you can use any currency that uses decimals (most modern world currencies).
+The app supports all currencies available on Android; however, automatic conversion of exchange rates for spendings in foreign currency is available only for USD, JPY, BGN, CZK, DKK, GBP, HUF, PLN, RON, SEK, CHF, ISK, NOK, HRK, RUB, TRY, AUD, BRL, CAD, CNY, HKD, IDR, ILS, INR, KRW, MXN, MYR, NZD, PHP, SGD, THB and ZAR.
 
 **2. Why does my antivirus consider the application dangerous?**
 
-The application has the ability to capture SMS and Push Notifications, which can potentially be regarded as a threat. Happy to inform you that Mas Money keeps all the data on the local device only and NEVER shares it with whoever. Moreover, the application captures messages strictly in accordance with user rules including the ability totally turn this feature off.
+The Mas Money app has features to capture SMS and Push Notifications to help manage your expenses more conveniently. While this capability might raise alerts from your antivirus, rest assured that all data is securely stored on your local device and never shared with anyone else. Importantly, you have full control over this feature: it operates only according to your personal settings, and you can disable it completely at any time.
 
 **3. Why doesn't message capture work on my device?**
 
-Some devices(for instance Xiaomi and Huawei) have their own highly customized Android skins which may require additional tweaks from the user side. Please ensure that the application is allowed to work in the background mode, it is added to the battery-saver exceptions list and allowed for the autostart.
+Some devices (for instance, Xiaomi and Huawei) have their own highly customized Android skins, which may require additional tweaks from the user. Please ensure that the application is allowed to work in background mode, is added to the battery-saver exceptions list, and is allowed to autostart. 
+You can find some additional information at this [link](https://github.com/ArtemenkoAndrii/MasHome/wiki/Notification-Access).
 
-**4. I would like to propose an extra feature for this app, what should I do?**
+**4. I would like to propose an extra feature for this app. What should I do?**
 
-Please contact us at mas.home.app@gmail.com and we will answer you as soon as possible.
+Please contact us at mas.home.app@gmail.com, and we will respond as soon as possible.
