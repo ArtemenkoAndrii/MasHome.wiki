@@ -1,9 +1,11 @@
-Capturing push notifications is a convenient method to automatically track spending. To enable Mas Money to capture push notifications, please follow these steps:
-1. Allow the "Capture notifications" switcher on the Settings menu of the Budget tab.
-![image](https://user-images.githubusercontent.com/19709306/204109778-654dafce-7b63-4319-a138-5528de4e8869.png)
+Capturing SMS and push notifications offers a convenient way to automatically track your spending. To enable this feature in Mas Money, follow these steps:
+* Open the app settings.
+* Turn on the toggles for "Capture Notifications" and "Capture SMS."
 
-2. Allow notification access in the Android settings menu.
-Different devices may have different settings, but the most common examples are listed below.
+![image](https://github.com/ArtemenkoAndrii/MasHome/assets/19709306/0ba3a428-e9e0-42af-bf6a-4369446af8de)
+
+## Devices
+Some device manufacturers use non-standard Android interfaces, which may necessitate additional custom actions.
 
 **Google Pixel devices:**
 * Open "Setting" menu and type "Device and app notifications" in the search box.
