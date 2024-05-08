@@ -1,4 +1,12 @@
-The Mas Money is a spending tracker designed for simplicity and convenience in your daily life. Entering your expenses requires just a few taps. Plus, the app can automatically fetch data from your bank notifications or SMS, saving you the hassle of doing it manually.
+## What is Mas Money?
+The Mas Money app makes tracking your spending effortless. With just a few taps, you can log your expenses, or let the app automatically capture them from your bank notifications and SMS. It's designed for convenience, making it easier than ever to manage your daily finances.
+
+![image](https://github.com/ArtemenkoAndrii/MasHome/assets/19709306/a27cc78f-a723-4fec-ad01-1add7fcac4f0)
+
+Thanks to a special algorithm, the app can automatically recognize push/SMS messages about expenses and create flexible rules using the capabilities of the built-in GPT Chat assistant.
+
+![image](https://github.com/ArtemenkoAndrii/MasHome/assets/19709306/7d81d2c5-e3f1-4ef2-804f-464289d19150)
+
 
 ## Key Terms
 **Spending** - A one-time purchase. For example, buying a 2 euro coffee.
@@ -11,42 +19,12 @@ The Mas Money is a spending tracker designed for simplicity and convenience in y
 
 **Message rule** - A rule crafted by the user to determine how spending messages (push notifications and SMS) are captured.
 
-## Budget basics
-The **week-based budgets** start every same day of the week, for instance, every Monday. The exact day can be configured in the budget settings.
+## Getting Started
+The app does not require registration and is extremely easy to use. By default, the app uses monthly budgets and already includes a set of built-in expense categories. However, you can easily modify this in the budget template.
 
-The **month-based budgets** start every same day of the month. For instance 5 of September, then the 5 of October, etc. It also can be configured.
+![image](https://github.com/ArtemenkoAndrii/MasHome/assets/19709306/2f8683cd-0167-44cb-9639-a0d629cb399a)
 
-**Quartal** and **year-based** budgets always have a fixed start date - the beginning of the quartal and the beginning of the year respectively.
-
-Most budgets have similar expenditure items and repeat over time. That is why we've created the **budget template** - it contains typical expenditures and each new budget is created based on them.
-![image](https://user-images.githubusercontent.com/19709306/198694340-a515d64d-526f-484f-9fe2-41637ed213d3.png)
-
-## Capturing messages
-In today's world, most purchases are paid for with credit and debit cards. If your bank informs you about such operations via SMS or push notifications, you can set up automatic spending accounting.
-
-To create a message rule go to the "Messages" tab, tap on the three dots menu and choose "Rules". On the tab that opens, click the plus button.
-
-**Sender** - message sender name(usually this is a bank name)
-
-**Expenditure matcher** - any word or phrase from the message body which identifies the expenditure.
-
-**Amount matcher** - a template for recognizing the transaction amount.
-
-**Expenditure** - an expenditure name to bind spending.
-
-To enable this option please ensure [notification access is allowed](https://github.com/ArtemenkoAndrii/MasHome/wiki/Notification-Access)  for the Mas Money app.
-
-### Example 1:
-In this example, the sender is **BBVA Spain** and the expenditure matcher is **STARTBUCKS** (Let's bind coffee to the "Food").
-
-The amount is **11,90 EUR** but because the exact value each time can be different we use **{amount}** as a placeholder to specify that any amount can be here.
-![image](https://user-images.githubusercontent.com/19709306/201643299-930acb64-0ce2-4a7b-a6ce-91f02a1008c5.png)
-
-### Example 2:
-In this example, the sender is **Revolut** and the expenditure matcher is **Fcia** (Apparently an abbreviation for the word pharmacy).
-
-The amount is **€8** but pay attention, it isn't the only amount in this message. So to make the amount matcher more unique we use an additional word from the message: **Paid €{amount}**. It says we are interested in any amount which starts after "Paid €" phrase.
-![image](https://user-images.githubusercontent.com/19709306/201660547-856b1340-406e-45e2-9c44-c35939563a57.png)
+For greater transparency, automatic message capture is turned off by default. You can enable it in the app settings. For more detailed information, follow this link.
 
 ## FAQ
 **1. What currencies does Mas Money support?**
