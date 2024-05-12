@@ -43,3 +43,4 @@ You can find some additional information at this [link](https://github.com/Artem
 **4. I would like to propose an extra feature for this app. What should I do?**
 
 Please contact us at mas.home.app@gmail.com, and we will respond as soon as possible.
+You can also ask a question in our Telegram channel: https://t.me/masHomeApp
