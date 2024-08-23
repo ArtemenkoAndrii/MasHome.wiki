@@ -1,7 +1,8 @@
 ## What is Mas Money?
 The [Mas Money](https://play.google.com/store/apps/details?id=com.mas.mobile) app makes tracking your spending effortless. With just a few taps, you can log your expenses, or let the app automatically capture them from your bank notifications and SMS. It's designed for convenience, making it easier than ever to manage your daily finances.
 
-![image](https://github.com/ArtemenkoAndrii/MasHome/assets/19709306/a27cc78f-a723-4fec-ad01-1add7fcac4f0)
+![Home](https://github.com/user-attachments/assets/9af9bbf2-dfbe-4616-9589-0dc47f6c723b)
+
 
 Thanks to a special algorithm, the app can automatically recognize push/SMS messages about expenses and create flexible rules using the capabilities of the built-in GPT Chat assistant.
 
