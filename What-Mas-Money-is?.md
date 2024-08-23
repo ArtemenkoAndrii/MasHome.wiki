@@ -6,7 +6,7 @@ The [Mas Money](https://play.google.com/store/apps/details?id=com.mas.mobile) ap
 
 Thanks to a special algorithm, the app can automatically recognize push/SMS messages about expenses and create flexible rules using the capabilities of the built-in GPT Chat assistant.
 
-![image](https://github.com/user-attachments/assets/bdb1f07c-9f31-43c4-9672-653dc4b70967)
+![image](https://github.com/user-attachments/assets/6de23ea5-105c-402e-86c1-ad24ae8bb748)
 
 
 ## Key Terms
