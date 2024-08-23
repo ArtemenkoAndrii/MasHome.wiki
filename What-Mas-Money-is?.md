@@ -12,13 +12,15 @@ Thanks to a special algorithm, the app can automatically recognize push/SMS mess
 ## Key Terms
 **Spending** - A one-time purchase. For example, buying a 2 euro coffee.
 
-**Expenditure** - A collection of spendings grouped together. For instance, coffee spending might be categorized under "Food" expenditure.
+**Category** - A collection of spendings grouped together. For instance, coffee spending might be categorized under "Food" category.
+
+**Expenditures** - When creating each new budget, the list of categories is automatically added to the budget and is called expenditures.
 
 **Budget** - A set of planned expenditures for a specific time period. Mas Money supports budget periods such as a week, two weeks, a month, a quarter, and a year.
 
 **Message** - A push notification or SMS captured according to the message rules.
 
-**Message rule** - A rule crafted by the user to determine how spending messages (push notifications and SMS) are captured.
+**Message template** - Describes what the spending messages template (push or SMS) looks like.
 
 ## Getting Started
 The app does not require registration and is extremely easy to use. By default, the app uses monthly budgets and already includes a set of built-in expense categories. However, you can easily modify this in the budget template.
